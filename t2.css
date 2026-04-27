@@ -1,0 +1,27 @@
+.btn{
+    font-size: 16px;
+    margin: 5px;
+}
+.normal{
+    border-color: blue;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+}
+.outline{
+    border-radius: 5px;
+    border: 2px solid blue;
+    color: blue;
+}
+.ugur{
+    border-color: green;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+}
+.tehluke{
+    border-color: red;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+}

@@ -1,0 +1,25 @@
+th{
+    background-color: gray;
+    height: 5px;
+    color: white;
+    padding: 30px;
+}
+
+tr:nth-child(even) {
+    background-color: white;
+
+}
+.movcud{
+
+    background-color: green;
+    color: white;
+    padding: 2px;
+    border-radius: 10px;
+}
+.bitib{
+
+    background-color: red;
+    color: white;
+    padding: 2px;
+    border-radius: 10px;
+}
